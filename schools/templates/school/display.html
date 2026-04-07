@@ -1,0 +1,8 @@
+{% extends 'school/base.html'%}
+{% block block_content%}
+{%for record in posts%}
+<li>{{record.name}} {{record.address}} {{record.telephoneno}}</li>
+
+{%endfor%}
+{% include 'school/pagination.html' with page=posts %}
+{%endblock%}

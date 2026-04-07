@@ -1,0 +1,23 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Untitled Document</title>
+
+</head>
+
+<body>
+<div class="pagination">
+<span class="step_link">
+{% if page.has_previous %}
+<a href="?page={{page.previous_page_number}}">Previous </a>
+{%endif%}
+<span class="current">
+Page {{page.number}} of  {{page.paginator.num_pages}}
+</span>
+{% if page.has_next%}
+<a href="?page={{page.next_page_number}}">Next</a>
+{%endif%}
+</span>
+</body>
+</html>
